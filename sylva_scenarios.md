@@ -2,9 +2,7 @@
 
 This section outlines the specific configurations used for the CI scenarios based on RKE2 and Kubeadm.
 
-At a high level, these tests validate the successful deployment of both management and workload clusters using RKE2 and Kubeadm within an OpenNebula environment. The deployments utilize [CAPONE](https://github.com/OpenNebula/cluster-api-provider-opennebula), the Cluster API implementation for OpenNebula.
-
-At a high level, the tests validate the successful deployment of both management and workload clusters on OpenNebula using [CAPONE](https://github.com/OpenNebula/cluster-api-provider-opennebula), the Cluster API provider for OpenNebula. These scenarios ensure not only that clusters are provisioned correctly with RKE2 and Kubeadm, but also that they meet the basic operational and functional requirements defined by the Sylva project.
+At a high level, these tests validate the successful deployment of both management and workload clusters on OpenNebula using [CAPONE](https://github.com/OpenNebula/cluster-api-provider-opennebula), the Cluster API provider for OpenNebula. The deployments leverage RKE2 and Kubeadm to provision clusters, while the test scenarios ensure that the resulting clusters meet the core operational and functional requirements established by the Sylva project.
 
 Both RKE2 and Kubeadm use CAPONE as the infrastructure provider. For bootstrapping, Kubeadm relies on CABPK, while RKE2 uses CABPR.
 
